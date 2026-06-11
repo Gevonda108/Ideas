@@ -1,4 +1,4 @@
-# Bot Discord Dukungan Teknis - "Semua Bisa Kamu Beli"
+# Bot Discord Dukungan Teknis - "wo hen ai ni"
 
 Bot Discord untuk customer support menggunakan AI API.
 
