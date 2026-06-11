@@ -36,5 +36,4 @@ python bot.py
 ```
 
 ## 📌 Status
-- 🔄 Development
-- 📍 Value: 200 points
+- 🔄 Development and planning
